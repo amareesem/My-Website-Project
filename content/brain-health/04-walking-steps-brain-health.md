@@ -18,9 +18,9 @@ focusKeyword: "how many steps a day for brain health"
 featuredImageAlt: "A woman walks a tree-lined neighborhood sidewalk in morning light"
 ---
 
-If the goal of 10,000 steps a day has ever made you close the app and give up, here is some encouraging news. You may not need that number for your brain.
+If the goal of 10,000 steps a day has ever made you close the app and give up, here is some encouraging news. You may not need that number for your brain. (The app can calm down.)
 
-In 2025, researchers in the Harvard Aging Brain Study reported a careful look at walking, brain changes, and thinking skills. They followed cognitively healthy older adults, some for as long as 14 years, and measured daily steps with a pedometer rather than relying on memory. In people who already had elevated amyloid, a protein that can build up in the brain in Alzheimer's disease, higher step counts were associated with slower buildup of tau, another protein tied to Alzheimer's, and with slower cognitive decline. That link leveled off around 5,000 to 7,500 steps a day.
+In 2025, researchers in the Harvard Aging Brain Study reported a careful look at walking, brain changes, and thinking skills. They followed cognitively healthy older adults, some for as long as 14 years, and measured daily steps with a pedometer rather than relying on memory. Good call. Memory of your own walking is famously generous. In people who already had elevated amyloid, a protein that can build up in the brain in Alzheimer's disease, higher step counts were associated with slower buildup of tau, another protein tied to Alzheimer's, and with slower cognitive decline. That link leveled off around 5,000 to 7,500 steps a day.
 
 This was an observational study. It shows an association, not proof that walking will change the course of Alzheimer's for any one person. Even so, it offers a reachable goal, especially if you have been told that only a big exercise plan "counts."
 
@@ -44,13 +44,13 @@ Among people with elevated amyloid at the start, those who walked more had a slo
 
 The team sorted activity into ranges: inactive (3,000 steps or fewer a day), low (3,001 to 5,000), moderate (5,001 to 7,500), and active (7,501 or more). Compared with inactive people who had elevated amyloid, even the low-activity group had slower tau buildup and slower cognitive decline. Moderate activity was associated with further slowing. After that, the curve flattened. People who took 7,501 or more steps did not show a clear extra gain over the moderate group.
 
-That is why "you don't need 10,000 steps" is a fair headline, as long as we stay honest about what the study can and cannot say. Ten thousand steps may still be a fine goal for heart health or general fitness. For this brain-health association, the benefit appeared to plateau in the 5,000 to 7,500 range.
+That is why "you don't need 10,000 steps" is a fair headline, as long as we stay honest about what the study can and cannot say. Ten thousand steps may still be a fine goal for heart health or general fitness. For this brain-health association, the benefit appeared to plateau in the 5,000 to 7,500 range. The extra laps are optional, not a moral victory.
 
 A Harvard Gazette summary of the same paper described model estimates in which reaching a threshold of cognitive worsening took longer in the more active groups than in the inactive group. Those are estimates from the data, not a stopwatch on Alzheimer's. The safer way to say it is the way the scientists did: more steps were associated with slower decline, up to a moderate daily total.
 
 ## A Goal You Can Work Toward
 
-If you are already near 5,000 steps, you may not need a new athletic identity. If you are well below that, you do not have to get there tomorrow. Adding a short walk after a meal, parking a little farther away, or taking a phone call on foot can raise a daily count over time. Every step counts, and small increases can add up.
+If you are already near 5,000 steps, you may not need a new athletic identity. If you are well below that, you do not have to get there tomorrow. Adding a short walk after a meal, parking a little farther away, or taking a phone call on foot can raise a daily count over time. Every step counts, and small increases can add up. The mailbox counts. The loop around the block counts.
 
 This pairs well with an earlier PEAK piece, [The Simple Morning Habit That Protects Your Brain (No Gym Required)](https://www.peakcognitivelongevity.com/blog/morning-exercise-brain-health/). That post is about timing, moving soon after you wake. This one is about how much walking was linked with brain changes in a long study. Together they are more useful than either one alone.
 
@@ -75,7 +75,7 @@ Stay sharp. Stay strong. Stay PEAK.
 
 ### How many steps a day are linked with brain health in this study?
 
-The association with slower tau buildup and slower cognitive decline leveled off around 5,000 to 7,500 steps a day in people with elevated amyloid. Even about 3,000 to 5,000 steps was associated with slower changes than being largely inactive.
+The association with slower tau buildup and slower cognitive decline leveled off around 5,000 to 7,500 steps a day in people with elevated amyloid. Even about 3,000 to 5,000 steps was associated with slower changes than being largely inactive. You can put the giant-step guilt down.
 
 ### Does walking prevent Alzheimer's disease?
 

@@ -17,11 +17,11 @@ focusKeyword: "hearing loss and dementia"
 featuredImageAlt: "An older woman wears testing headphones while a clinician checks her hearing"
 ---
 
-If you have started asking people to repeat themselves, or if a busy restaurant leaves you exhausted, it can feel like a memory problem. Sometimes it is hearing. The two are more connected than most people think, and it is worth getting a clear answer instead of guessing.
+You lean in at a noisy restaurant. You smile and nod. Later you realize you agreed to something you did not quite hear. If you have started asking people to repeat themselves, or if a busy restaurant leaves you exhausted, it can feel like a memory problem. Sometimes it is hearing. The two are more connected than most people think, and it is worth getting a clear answer instead of guessing.
 
-Hearing loss is one of the Lancet Commission's list of dementia risk factors that can be worked on. That does not mean hearing trouble will lead to dementia, and it does not mean a hearing aid will prevent it. It does mean hearing care belongs on a brain-health checklist, right beside blood pressure and cholesterol.
+Hearing loss is one of the Lancet Commission's list of dementia risk factors that can be worked on. That does not mean hearing trouble will lead to dementia, and it does not mean a hearing aid will prevent it. It does mean hearing care belongs on a brain-health checklist, right beside blood pressure and cholesterol. Same list. Less drama than the internet usually brings.
 
-The most careful evidence we have so far comes from ACHIEVE, a large NIH-funded trial of hearing care in adults aged 70 to 84. The results are hopeful in one group and honestly disappointing in another. Both parts of the story matter.
+The most careful evidence we have so far comes from ACHIEVE, a large NIH-funded trial of hearing care in adults aged 70 to 84. The results are hopeful in one group and honestly disappointing in another. Both parts of the story matter. (The disappointing part is not a footnote. It is the main result.)
 
 ## Key Takeaways
 
@@ -38,11 +38,11 @@ The ACHIEVE study asked whether a hearing intervention, hearing aids plus counse
 
 Participants came from two different groups. One group, 238 people, was already taking part in a heart-health study. On average, they were older and had more risk factors for cognitive decline. The other group, 739 people, was made up of healthy volunteers newly recruited from the community.
 
-That split turned out to be the key to understanding the results.
+That split turned out to be the key to understanding the results. Same trial. Two very different rooms.
 
 ## What the Trial Found, and What It Did Not
 
-When researchers looked at everyone together, the hearing intervention was not better than the health-education program at slowing declines in thinking and memory over three years. That is the main, overall result, and it should be said clearly.
+When researchers looked at everyone together, the hearing intervention was not better than the health-education program at slowing declines in thinking and memory over three years. That is the main, overall result, and it should be said clearly. The headline you may have seen is not the whole paper.
 
 When they looked at the two groups separately, the picture changed:
 
@@ -55,15 +55,15 @@ The National Institute on Aging summarized the high-risk finding in its coverage
 
 ## How to Read a "48%" Result Without Overpromising
 
-A 48% slower decline in a higher-risk subgroup is a meaningful research finding. It is not the same as "hearing aids protect memory" or "hearing aids prevent dementia." It applies to a specific group in a three-year trial. It does not tell you what will happen for you.
+A 48% slower decline in a higher-risk subgroup is a meaningful research finding. It is not the same as "hearing aids protect memory" or "hearing aids prevent dementia." It applies to a specific group in a three-year trial. It does not tell you what will happen for you. A good number can still be a narrow number.
 
-Even so, there is a practical takeaway that does not depend on overreading the statistics. If you are missing parts of conversations, your brain is working harder just to keep up. That extra effort can feel like fog or fatigue. Getting your hearing checked does not require you to decide anything in advance about hearing aids. It simply gives you information.
+Even so, there is a practical takeaway that does not depend on overreading the statistics. If you are missing parts of conversations, your brain is working harder just to keep up. That extra effort can feel like fog or fatigue. Like doing a puzzle while someone talks over it. Getting your hearing checked does not require you to decide anything in advance about hearing aids. It simply gives you information.
 
 This fits the spirit of Basecamp 1 in the PEAK program, which is about foundations and observation: know your baselines before you try to change them. You can see how that stage works on [The Program](https://www.peakcognitivelongevity.com/#program) page. ACHIEVE is also noted on the [Evidence page](https://www.peakcognitivelongevity.com/#evidence).
 
 ## A Simple Next Step
 
-If you are 30 or older and hearing has not been checked in a long time, or if a partner has started to mention the television volume, ask your clinician about a hearing test. If you already know you have hearing loss and have been putting off treatment, this trial is a reason to reopen the conversation, especially if you have other risk factors for cognitive decline.
+If you are 30 or older and hearing has not been checked in a long time, or if a partner has started to mention the television volume, ask your clinician about a hearing test. (The remote is not "just getting sensitive." Sometimes the ears are.) If you already know you have hearing loss and have been putting off treatment, this trial is a reason to reopen the conversation, especially if you have other risk factors for cognitive decline.
 
 None of this replaces medical advice. Hearing care should be planned with a qualified clinician who knows your health history.
 

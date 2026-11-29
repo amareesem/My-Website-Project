@@ -18,9 +18,9 @@ focusKeyword: "MIND diet Thanksgiving"
 featuredImageAlt: "A plate of greens, roasted vegetables, salmon, berries, and walnuts on a fall table"
 ---
 
-Thanksgiving is a hard week to talk about food without sliding into guilt or hype. So let's skip both. You can enjoy the table and still lean toward foods that have a good track record for heart and brain health: leafy greens, berries, nuts, olive oil, and fish. That pattern has a name, the MIND diet, and it deserves an honest telling, especially if you are gathering with family and thinking about a parent or grandparent who had dementia.
+Thanksgiving is a hard week to talk about food without sliding into guilt or hype. The pie has not even landed and someone is already doing math. So let's skip both. You can enjoy the table and still lean toward foods that have a good track record for heart and brain health: leafy greens, berries, nuts, olive oil, and fish. That pattern has a name, the MIND diet, and it deserves an honest telling, especially if you are gathering with family and thinking about a parent or grandparent who had dementia.
 
-The encouraging news comes mostly from observational studies, in which researchers watch what people already eat. The more cautious news comes from a 2023 randomized trial. In that three-year study, both the MIND diet group and the control group improved, and there was no significant difference between them. Both groups also lost weight. That does not make the MIND pattern a failure. It does mean we should not sell it as a proven, stand-alone way to protect memory.
+The encouraging news comes mostly from observational studies, in which researchers watch what people already eat. The more cautious news comes from a 2023 randomized trial. In that three-year study, both the MIND diet group and the control group improved, and there was no significant difference between them. Both groups also lost weight. That does not make the MIND pattern a failure. It does mean we should not sell it as a proven, stand-alone way to protect memory. A good plate is not a magic plate.
 
 ## Key Takeaways
 
@@ -40,13 +40,13 @@ A MIND-style plate leans on:
 - Poultry and beans as regular proteins
 - Less red meat, butter and stick margarine, full-fat cheese, pastries and sweets, and fried food
 
-You do not have to follow it perfectly for it to be useful. Think of it as a pattern, not a scorecard for a single Thursday.
+You do not have to follow it perfectly for it to be useful. Think of it as a pattern, not a scorecard for a single Thursday. Thursday has mashed potatoes. That is allowed.
 
 PEAK's Food Fight series already covers several of these building blocks: [leafy greens](https://www.peakcognitivelongevity.com/blog/leafy-greens-weight-loss-brain-health/), [nuts and seeds](https://www.peakcognitivelongevity.com/blog/nuts-seeds-weight-loss-brain-health/), [low-mercury fish](https://www.peakcognitivelongevity.com/blog/low-mercury-fish-omega-3-brain-health/), and [colorful vegetables](https://www.peakcognitivelongevity.com/blog/eat-the-rainbow-colorful-vegetables/). Dr. Lori King's free e-book, [Food Fight](https://www.peakcognitivelongevity.com/#ebook), goes further on how food touches weight, long-term health, and the brain at the same time.
 
 ## What the 2023 Trial Actually Found
 
-The trial, published in the New England Journal of Medicine, enrolled 604 people who were overweight, had a less-than-ideal diet, and had a family history of Alzheimer's disease. They were 65 or older and did not have cognitive impairment at the start. One group was coached to follow the MIND diet. The other group followed a usual diet with mild calorie reduction. Both groups were asked to cut about 250 calories a day, and both got a lot of support from dietitians.
+The trial, published in the New England Journal of Medicine, enrolled 604 people who were overweight, had a less-than-ideal diet, and had a family history of Alzheimer's disease. They were 65 or older and did not have cognitive impairment at the start. One group was coached to follow the MIND diet. The other group followed a usual diet with mild calorie reduction. Both groups were asked to cut about 250 calories a day, and both got a lot of support from dietitians. This was not "eat greens and good luck."
 
 After three years, there was no significant statistical difference in the change in cognition between the two groups. Global cognition scores rose by 0.205 standardized units in the MIND group and by 0.170 in the control group (mean difference, 0.035; 95% CI, -0.022 to 0.092; P = 0.23). The MIND group lost 5.0 kilograms (95% CI, -5.8 to -4.1), or about 11 pounds. The control group lost 4.8 kilograms (95% CI, -5.7 to -4.0), also about 11 pounds. The authors note that the control group, who were also asked to cut calories, probably improved their diet as well, given the similar weight loss, and that practice effects from repeated cognitive testing could help explain why both groups improved.
 
@@ -56,7 +56,7 @@ This was a careful study with a quieter headline than earlier observational pape
 
 Diet is one piece of brain health, not the whole picture. In the U.S. POINTER trial, the MIND diet was one part of a broader program that also included exercise, mental and social challenge, and health monitoring. That is different from testing a diet by itself. The [Alzheimer's Association POINTER summary](https://www.alz.org/us-pointer/study-results) has those results.
 
-At PEAK, anti-inflammatory eating is a focus of Basecamp 2 (Inflammation), under the "Energy" letter of the PEAK framework. The aim is not a perfect holiday. It is a pattern you can return to after the weekend.
+At PEAK, anti-inflammatory eating is a focus of Basecamp 2 (Inflammation), under the "Energy" letter of the PEAK framework. The aim is not a perfect holiday. It is a pattern you can return to after the weekend. Monday still exists. That is the point.
 
 ## A Thanksgiving Plate Without the Guilt
 
@@ -90,7 +90,7 @@ Stay sharp. Stay strong. Stay PEAK.
 
 ### What is the MIND diet?
 
-It is an eating pattern that mixes the Mediterranean diet and the DASH diet, with a focus on foods linked to brain health, such as leafy greens, berries, nuts, olive oil, and fish.
+It is an eating pattern that mixes the Mediterranean diet and the DASH diet, with a focus on foods linked to brain health, such as leafy greens, berries, nuts, olive oil, and fish. A pattern. Not a pie ban.
 
 ### Did the MIND diet fail its big trial?
 

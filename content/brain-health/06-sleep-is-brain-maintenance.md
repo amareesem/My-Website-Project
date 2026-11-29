@@ -18,9 +18,9 @@ focusKeyword: "sleep and Alzheimer's risk"
 featuredImageAlt: "A calm bedroom with a made bed and a low bedside lamp in the evening"
 ---
 
-While you sleep, your brain is not off the clock. Researchers think this is when the brain stores memories and runs a kind of overnight cleaning system, sometimes called the glymphatic system, that may help clear waste. You do not have to remember that name. The idea is simple: sleep is not lost time. It is maintenance.
+While you sleep, your brain is not off the clock. It is more like the night crew. Researchers think this is when the brain stores memories and runs a kind of overnight cleaning system, sometimes called the glymphatic system, that may help clear waste. You do not have to remember that name. (Glymphatic is a lot of syllables for "the brain tidies up.") The idea is simple: sleep is not lost time. It is maintenance.
 
-That is why sleep belongs in any honest conversation about brain health, especially in late fall, when the days are shorter and holiday schedules start to crowd the evening. It is also why brain fog and short nights so often show up together.
+That is why sleep belongs in any honest conversation about brain health, especially in late fall, when the days are shorter and holiday schedules start to crowd the evening. It is also why brain fog and short nights so often show up together. One short night is a plot twist. A month of them is a pattern.
 
 Here is the equally important half of the story. Poor sleep and sleep-disordered breathing are associated with cognitive decline, and the relationship with Alzheimer's appears to run in both directions. The National Institute on Aging also notes that it is not yet known whether improving sleep lowers Alzheimer's risk. So this post will not promise that a better bedtime will prevent dementia. It will explain what we know, what we don't, and what is still worth doing.
 
@@ -37,17 +37,17 @@ Here is the equally important half of the story. Poor sleep and sleep-disordered
 
 During deep sleep, the brain is busy. One line of research suggests that a cleaning system becomes more active then, helping to flush out waste products that build up during the day. Another line of research looks at how sleep supports memory, moving what you learned or experienced into more stable storage.
 
-These are active areas of study, not settled slogans. "Researchers think" is the right tone. Still, the basic picture is easy to live with: a regular night's sleep is one of the ways you take care of a busy brain, just as you would take care of a busy body.
+These are active areas of study, not settled slogans. "Researchers think" is the right tone. Still, the basic picture is easy to live with: a regular night's sleep is one of the ways you take care of a busy brain, just as you would take care of a busy body. You would not skip oil changes and call the car lazy.
 
 PEAK's [Evidence page](https://www.peakcognitivelongevity.com/#evidence) includes entries on sleep and this overnight cleaning research if you want more of the scientific timeline.
 
 ## What We Know About Sleep and Alzheimer's, and What We Don't
 
-The National Institute on Aging has asked a direct question: does poor sleep raise the risk for Alzheimer's disease? The short version of their answer is cautious. Studies have associated poor sleep and sleep-disordered breathing with cognitive decline. The relationship with Alzheimer's seems to run in both directions. That means poor sleep may be a risk factor, and the disease process itself may also make sleep worse. Sorting cause from effect is hard.
+The National Institute on Aging has asked a direct question: does poor sleep raise the risk for Alzheimer's disease? The short version of their answer is cautious. Studies have associated poor sleep and sleep-disordered breathing with cognitive decline. The relationship with Alzheimer's seems to run in both directions. That means poor sleep may be a risk factor, and the disease process itself may also make sleep worse. Sorting cause from effect is hard. The science is honest about that. We should be too.
 
 NIA also states that it is not yet known whether improving sleep lowers Alzheimer's risk. That sentence should stay in the front of our minds. A good sleep routine is still worth it for mood, attention, safety, and overall health. It should not be sold as a way to prevent Alzheimer's.
 
-If you have been relying on late nights to get everything done, you are in good company, especially in midlife, when work and family can split the night in half. You do not have to fix this perfectly. You can start by treating sleep as a form of brain care, not as a luxury you will get around to later.
+If you have been relying on late nights to get everything done, you are in good company, especially in midlife, when work and family can split the night in half. You do not have to fix this perfectly. You can start by treating sleep as a form of brain care, not as a luxury you will get around to later. "Later" is how a reasonable bedtime becomes a very late one.
 
 ## A Practical Target: 7 to 9 Hours, and a Steady Rhythm
 
@@ -56,7 +56,7 @@ The National Institute on Aging's guidance on sleep and older adults points to 7
 Good habits matter as much as the number:
 
 - Keep a regular wake time, even on weekends, as much as you reasonably can.
-- Give yourself a wind-down period. Dim the lights, put the phone down, and let the day end on purpose.
+- Give yourself a wind-down period. Dim the lights, put the phone down, and let the day end on purpose. The phone can survive without you. Probably.
 - Watch late-night meals and caffeine. Eating very late can work against the body's clock. For more on meal timing, see [Late-Night Eating and Weight Gain: Why You Should Stop Eating 3 Hours Before Bed](https://www.peakcognitivelongevity.com/blog/late-night-eating-weight-gain/).
 - Make the bedroom as dark, cool, and quiet as you can.
 
@@ -64,7 +64,7 @@ These are ordinary habits, not a special protocol. If sleep is still poor after 
 
 ## When to Ask About Snoring or Sleep Apnea
 
-Sleep-disordered breathing means breathing is interrupted or shallow during sleep. Sleep apnea is the name many people know. It can leave you tired, foggy, or headachy, and a partner may notice loud snoring or pauses in breathing.
+Sleep-disordered breathing means breathing is interrupted or shallow during sleep. Sleep apnea is the name many people know. It can leave you tired, foggy, or headachy, and a partner may notice loud snoring or pauses in breathing. If someone has nudged you about the snoring, that nudge is data.
 
 Because this kind of sleep problem is associated with cognitive decline, it is worth mentioning to a clinician if you snore loudly, wake gasping, or feel unrefreshed after what should have been a full night. Testing and treatment are medical decisions. This post is only a nudge to bring the topic up.
 
@@ -91,7 +91,7 @@ Research has associated poor sleep and sleep-disordered breathing with cognitive
 
 ### Will improving my sleep lower my Alzheimer's risk?
 
-The National Institute on Aging says this is not yet known. Better sleep is still worth pursuing for thinking, mood, and overall health.
+The National Institute on Aging says this is not yet known. Better sleep is still worth pursuing for thinking, mood, and overall health. Worth it. Not a promise.
 
 ### How much sleep should I get?
 
