@@ -18,7 +18,7 @@ focusKeyword: "loneliness and cognitive decline"
 featuredImageAlt: "Two women laugh over coffee at a kitchen table"
 ---
 
-The day after Thanksgiving can be full, or it can feel oddly quiet. The dishes are done. Some guests have gone home. It is a natural moment to ask a simple question: who are you close to, and when did you last reach out?
+The day after Thanksgiving can be full, or it can feel oddly quiet. The dishes are done. Some guests have gone home. The leftovers are judging you from the fridge. It is a natural moment to ask a simple question: who are you close to, and when did you last reach out?
 
 That question is not small talk. Research from the National Institute on Aging associates social isolation and loneliness with a higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Social isolation is also one of the Lancet Commission's list of dementia risk factors that people and communities can work on. Of the known risk factors for dementia, more than 80% are modifiable, and the Lancet Commission estimates that addressing just 14 of them could prevent or delay up to 45% of dementia cases worldwide.
 
@@ -42,7 +42,7 @@ This is personal at PEAK. Dr. Lori King and Dr. Chris King each lost a parent to
 
 ## Leading With Connection, Not With Fear
 
-The holidays can put a spotlight on who is missing. They can also be hard for caregivers, who may be tired, or for people whose family relationships are strained. None of this is a test you can fail.
+The holidays can put a spotlight on who is missing. They can also be hard for caregivers, who may be tired, or for people whose family relationships are strained. None of this is a test you can fail. There is no gold star for a packed calendar.
 
 If you are caring for someone, or missing someone, the invitation is small. Call the person you have been meaning to call. Accept one invitation, or extend one. If a big gathering is too much, a walk, a shared leftover lunch, or a weekly video call can still count. The point is regular contact, not a perfect holiday card.
 
@@ -53,7 +53,7 @@ NIA's tips for staying connected are practical and kind. They include:
 - Scheduling regular check-ins with a family member, friend, or neighbor
 - Finding group activities that match your energy and mobility, including options in your community or online when leaving home is hard
 
-You do not have to do all of these. Pick one that feels like a fit, not a chore.
+You do not have to do all of these. Pick one that feels like a fit, not a chore. One real phone call beats a fantasy social life.
 
 ## Purpose, Retirement, and Being Present
 
@@ -81,7 +81,7 @@ Dementia is not your destiny. Stay sharp. Stay strong. Stay PEAK.
 
 ### Are loneliness and social isolation the same thing?
 
-No. Isolation is about how much contact you have. Loneliness is how you feel about that contact. Both have been associated with health risks, including risks to thinking and memory.
+No. Isolation is about how much contact you have. Loneliness is how you feel about that contact. Both have been associated with health risks, including risks to thinking and memory. You can be happily alone. You can be lonely in a crowd.
 
 ### Does staying social prevent dementia?
 
