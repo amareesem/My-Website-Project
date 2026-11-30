@@ -15,7 +15,7 @@ tags:
   - checkup
   - dementia risk
 focusKeyword: "normal lab results brain health"
-featuredImageAlt: "A person reading a short patient-portal message on a laptop at a kitchen table"
+featuredImageAlt: "A woman at a kitchen table looks at a laptop, with a winter window behind her"
 ---
 
 The message in the portal is short and cheerful. "Your results are normal. See you next year." You nod at the screen. Then you try to remember whether anyone actually looked at the numbers with your family history in mind, or just at whether they sat inside a reference range.
