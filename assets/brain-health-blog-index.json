@@ -165,5 +165,26 @@
     "readingTime": 6,
     "author": "Lori King, MD",
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
+  },
+  {
+    "title": "The Cuff Between the Greeting Cards: Blood Pressure and Your Brain",
+    "seoTitle": "Blood Pressure and Dementia Risk: What the SPRINT MIND Trial Found",
+    "description": "What the SPRINT MIND trial found about blood pressure and dementia risk, including the main result, the MCI finding, and why midlife numbers still matter.",
+    "slug": "blood-pressure-dementia-risk",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "blood pressure",
+      "hypertension",
+      "SPRINT MIND",
+      "dementia risk"
+    ],
+    "focusKeyword": "blood pressure and dementia risk",
+    "featuredImage": "/assets/blog/brain-health/blood-pressure-dementia-risk.jpg",
+    "featuredImageAlt": "A blood pressure cuff beside blank envelopes, wrapping paper, and a ribbon",
+    "publishedAt": "2026-12-10",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Midlife high blood pressure is one of the dementia risk factors that can be worked on, and it is easy to walk past in a busy season. The SPRINT MIND trial did not significantly reduce probable dementia, its primary outcome, but it did reduce mild cognitive impairment. Know your numbers, and talk with your clinician about a personal target."
   }
 ]
