@@ -165,5 +165,26 @@
     "readingTime": 6,
     "author": "Lori King, MD",
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
+  },
+  {
+    "title": "A Life Worth Staying Sharp For: Purpose, Presence, and the Holidays",
+    "seoTitle": "Purpose in Life and Brain Health: Why Meaning Matters as the Year Ends",
+    "description": "How a sense of purpose relates to brain health, including a Rush Memory and Aging Project study, and why presence matters as the year ends.",
+    "slug": "purpose-in-life-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "purpose",
+      "holidays",
+      "Alzheimer's",
+      "well-being"
+    ],
+    "focusKeyword": "purpose in life and brain health",
+    "featuredImage": "/assets/blog/brain-health/purpose-in-life-brain-health.jpg",
+    "featuredImageAlt": "Wrapped gifts on a living room table beside a window, with winter light on an empty armchair",
+    "publishedAt": "2026-12-22",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Under the wrapping paper and the travel plans is a simpler wish: to be present for the people we love, and to keep a life that still feels like our own. In one long-term study, greater purpose in life was associated with a lower risk of later Alzheimer's disease. That finding is observational, not a promise, and it is still worth taking seriously."
   }
 ]
