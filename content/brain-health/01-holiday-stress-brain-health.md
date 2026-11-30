@@ -15,7 +15,7 @@ tags:
   - dementia risk
   - cognitive decline
 focusKeyword: "holiday stress and brain health"
-featuredImageAlt: "A kitchen table with a holiday to-do list, wrapping paper, and a cooling cup of tea"
+featuredImageAlt: "A kitchen table with wrapping paper, a closed notebook, scissors, and a cup of tea"
 ---
 
 It is December 1, and the list already has a list. The gifts, the travel, the cookie exchange you agreed to in October (a version of you that had more energy, and fewer afternoon meetings). Your shoulders have been living up around your ears since the leftover turkey went into the freezer.
