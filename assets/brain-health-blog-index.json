@@ -165,5 +165,26 @@
     "readingTime": 6,
     "author": "Lori King, MD",
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
+  },
+  {
+    "title": "It Is Dark at 5:07 p.m.: Winter Light, Mood, and Your Brain",
+    "seoTitle": "Winter Light and Brain Health: Shorter Days, Mood, and Time Outdoors",
+    "description": "How shorter winter days relate to mood, sleep, and time outdoors, including a large UK Biobank study and when seasonal mood changes deserve a clinical conversation.",
+    "slug": "winter-light-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "winter light",
+      "mood",
+      "sleep",
+      "circadian rhythm"
+    ],
+    "focusKeyword": "winter light and brain health",
+    "featuredImage": "/assets/blog/brain-health/winter-light-brain-health.jpg",
+    "featuredImageAlt": "A person standing by a window in late afternoon winter light, with a darkening sky outside",
+    "publishedAt": "2026-12-15",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Short winter days can make 5 p.m. feel like bedtime. A large UK Biobank study associated more daytime time outdoors with better mood and sleep-related measures. That is not a dementia trial, and it is a reason to use the daylight you have, without turning winter into a project."
   }
 ]
