@@ -15,7 +15,7 @@ tags:
   - SPRINT MIND
   - dementia risk
 focusKeyword: "blood pressure and dementia risk"
-featuredImageAlt: "A pharmacy blood pressure cuff beside a display of greeting cards and wrapping paper"
+featuredImageAlt: "A blood pressure cuff beside blank envelopes, wrapping paper, and a ribbon"
 ---
 
 The blood pressure cuff at the pharmacy is tucked between the greeting cards and the wrapping paper. Most people walk past it like it is part of the decor.
