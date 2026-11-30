@@ -165,5 +165,26 @@
     "readingTime": 6,
     "author": "Lori King, MD",
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
+  },
+  {
+    "title": "The List Has a List: Holiday Stress and Your Brain",
+    "seoTitle": "Holiday Stress and Brain Health: What the Research Actually Shows",
+    "description": "What research really shows about holiday stress and brain health, including two key studies, their limits, and small ways to ease a packed December.",
+    "slug": "holiday-stress-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "stress",
+      "holidays",
+      "dementia risk",
+      "cognitive decline"
+    ],
+    "focusKeyword": "holiday stress and brain health",
+    "featuredImage": "/assets/blog/brain-health/holiday-stress-brain-health.jpg",
+    "featuredImageAlt": "A kitchen table with a holiday to-do list, wrapping paper, and a cooling cup of tea",
+    "publishedAt": "2026-12-01",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "A packed December is real, and it is not a diagnosis. Observational studies have associated ongoing midlife stress with later dementia risk, and higher perceived stress with faster cognitive decline in older adults. Stress is not one of the Lancet Commission's 14 factors. A few small pressure valves can still help you get through the month."
   }
 ]
