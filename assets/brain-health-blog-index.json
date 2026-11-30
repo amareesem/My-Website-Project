@@ -165,5 +165,26 @@
     "readingTime": 6,
     "author": "Lori King, MD",
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
+  },
+  {
+    "title": "The Open Bar Is Doing Fine on Its Own: Alcohol and Your Brain",
+    "seoTitle": "Alcohol and Brain Health: What the Research Shows During Party Season",
+    "description": "What research shows about alcohol and brain health during party season, including imaging studies, their limits, and how UK units compare with U.S. drinks.",
+    "slug": "alcohol-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "alcohol",
+      "holidays",
+      "dementia risk",
+      "brain structure"
+    ],
+    "focusKeyword": "alcohol and brain health",
+    "featuredImage": "/assets/blog/brain-health/alcohol-brain-health.jpg",
+    "featuredImageAlt": "A holiday party kitchen with a crowded counter of glasses and a punch bowl",
+    "publishedAt": "2026-12-08",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "Holiday parties make a third pour easy to accept. Observational imaging studies have associated regular drinking, including at levels many people call moderate, with differences in brain structure. That is not the same as proving that one toast causes harm, and it is a reason to be curious about the pattern over time."
   }
 ]
