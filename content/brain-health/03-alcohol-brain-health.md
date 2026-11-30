@@ -15,7 +15,7 @@ tags:
   - dementia risk
   - brain structure
 focusKeyword: "alcohol and brain health"
-featuredImageAlt: "A holiday party kitchen with a crowded counter of glasses and a punch bowl"
+featuredImageAlt: "A kitchen table crowded with glasses around a punch bowl of citrus punch"
 ---
 
 The neighbor's open house has a bar in the kitchen, a bar on the patio, and a person walking the living room with a bottle, "just in case." (The punch bowl is doing just fine on its own.)
