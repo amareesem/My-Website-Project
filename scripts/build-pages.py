@@ -224,6 +224,25 @@ def cta(extra=""):
 
 HOME = """
 <main id="main">
+  <script>
+    (function updateChristmasBanner(){
+      var remaining = Date.parse('2027-01-01T06:00:00Z') - Date.now();
+      document.documentElement.classList.toggle('christmas-banner-active', remaining > 0);
+      if(remaining > 0) setTimeout(updateChristmasBanner, Math.min(remaining, 2147483647));
+    })();
+  </script>
+  <section class="ebook-banner ebook-banner--original" aria-label="Free Food Fight e-book">
+    <h2 class="ebook-banner-title">Want our free e-book?</h2>
+    <p>Meet <em>Food Fight</em>: practical food swaps for your waistline, health, and brain.</p>
+    <a class="btn" href="/ebook/#ebook-signup">Get the Free E-book &rarr;</a>
+  </section>
+  <section class="ebook-banner ebook-banner--christmas" aria-label="A Christmas gift from PEAK: the free Food Fight e-book">
+    <svg class="ebook-gift" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h26v17H7zM4 11h32v7H4zM20 11v24M20 11c-8 0-12-2-12-6 0-5 12-4 12 6Zm0 0c8 0 12-2 12-6 0-5-12-4-12 6Z"/></svg>
+    <h2 class="ebook-banner-title">Merry Christmas!</h2>
+    <p class="ebook-banner-greeting">With warm wishes from the team at PEAK Cognitive Longevity</p>
+    <p>A little Christmas gift from our team to you: <em>Food Fight</em>, our free e-book.<br>Simple food swaps for a joyful holiday season and a healthier year ahead.</p>
+    <a class="btn" href="/ebook/#ebook-signup">Unwrap Your Free E-book &rarr;</a>
+  </section>
   <section class="stage">
     <!-- Hero photograph: Gray and Brown Mountain by Pixabay, Pexels License (free to use). https://www.pexels.com/photo/gray-and-brown-mountain-417173/ -->
     <picture>
