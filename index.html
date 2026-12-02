@@ -410,15 +410,22 @@
 
   .about-video{ display:block; width:100%; max-width:720px; height:auto; margin:20px auto 0; border-radius:12px; background:#000; }
 
-  .ebook-banner{ position:relative; isolation:isolate; overflow:hidden; background:#f7f5ef; border-top:3px solid #d6b66e; border-bottom:3px solid #d6b66e; padding:32px 24px 36px; text-align:center; }
-  .ebook-banner::before{ content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:url('assets/photos/christmas-forest-banner.jpg') center 48%/cover no-repeat; opacity:.35; }
-  .ebook-banner .ebook-gift{ display:block; width:36px; height:36px; margin:0 auto 12px; color:#7b2933; }
-  .ebook-banner .ebook-banner-title{ margin:0 auto 8px; max-width:850px; font:700 clamp(30px,4vw,44px)/1.2 'Lora',Georgia,serif; letter-spacing:normal; word-spacing:normal; color:#183e32; }
-  .ebook-banner p{ margin:0 auto 18px; max-width:760px; font:500 17px/1.6 'Rubik',Arial,sans-serif; letter-spacing:normal; word-spacing:normal; color:#183e32; }
-  .ebook-banner .ebook-banner-greeting{ margin-bottom:8px; color:#7b2933; font-weight:600; }
-  .ebook-banner .btn{ white-space:normal; line-height:1.5; letter-spacing:normal; background:#e7ce94; color:#102f29; border:2px solid #e7ce94; }
-  .ebook-banner .btn:hover{ background:#f4dfb4; border-color:#f4dfb4; }
-  .ebook-banner .btn:focus-visible{ outline:3px solid #183e32; outline-offset:4px; }
+  .ebook-banner{ position:relative; isolation:isolate; overflow:hidden; background:#edf2f5; padding:36px 24px; text-align:center; }
+  .ebook-banner::before{ content:""; position:absolute; inset:0; z-index:-1; background:url('assets/photos/ebook-alpine-lake-banner.jpg') center 52%/cover no-repeat; opacity:.35; }
+  .ebook-banner .ebook-banner-title{ margin:0 auto 10px; max-width:850px; font:800 clamp(24px,3vw,34px)/1.3 'Roboto',Arial,sans-serif; letter-spacing:normal; word-spacing:normal; color:#122d4e; text-shadow:0 1px 4px #fff; }
+  .ebook-banner p{ margin:0 auto 20px; max-width:760px; font:600 17px/1.65 'Rubik',Arial,sans-serif; letter-spacing:normal; word-spacing:normal; color:#122d4e; }
+  .ebook-banner .btn{ white-space:normal; line-height:1.5; letter-spacing:normal; }
+  .ebook-banner--christmas{ display:none; background:#f7f5ef; border-top:3px solid #d6b66e; border-bottom:3px solid #d6b66e; padding:32px 24px 36px; }
+  .christmas-banner-active .ebook-banner--christmas{ display:block; }
+  .christmas-banner-active .ebook-banner--original{ display:none; }
+  .ebook-banner--christmas::before{ pointer-events:none; background:url('assets/photos/christmas-forest-banner.jpg') center 48%/cover no-repeat; }
+  .ebook-banner--christmas .ebook-gift{ display:block; width:36px; height:36px; margin:0 auto 12px; color:#7b2933; }
+  .ebook-banner--christmas .ebook-banner-title{ margin:0 auto 8px; font:700 clamp(30px,4vw,44px)/1.2 'Lora',Georgia,serif; color:#183e32; text-shadow:none; }
+  .ebook-banner--christmas p{ margin:0 auto 18px; font:500 17px/1.6 'Rubik',Arial,sans-serif; color:#183e32; }
+  .ebook-banner--christmas .ebook-banner-greeting{ margin-bottom:8px; color:#7b2933; font-weight:600; }
+  .ebook-banner--christmas .btn{ background:#e7ce94; color:#102f29; border:2px solid #e7ce94; }
+  .ebook-banner--christmas .btn:hover{ background:#f4dfb4; border-color:#f4dfb4; }
+  .ebook-banner--christmas .btn:focus-visible{ outline:3px solid #183e32; outline-offset:4px; }
   .ebook-page{ font:17px/1.75 'Rubik',Arial,sans-serif; }
   .ebook-page h1,.ebook-page h2{ line-height:1.25; letter-spacing:normal; }
   .ebook-page h1{ font-size:clamp(40px,6vw,64px); margin:12px 0 18px; }
@@ -568,7 +575,19 @@
 
 <!-- HOME -->
 <div class="page active" id="page-home">
-  <section class="ebook-banner" aria-label="A Christmas gift from PEAK: the free Food Fight e-book">
+  <script>
+    (function updateChristmasBanner(){
+      var remaining = Date.parse('2027-01-01T06:00:00Z') - Date.now();
+      document.documentElement.classList.toggle('christmas-banner-active', remaining > 0);
+      if(remaining > 0) setTimeout(updateChristmasBanner, Math.min(remaining, 2147483647));
+    })();
+  </script>
+  <section class="ebook-banner ebook-banner--original" aria-label="Free Food Fight e-book">
+    <h2 class="ebook-banner-title">Want our free e-book?</h2>
+    <p>Meet <em>Food Fight</em>: practical food swaps for your waistline, health, and brain.</p>
+    <a class="btn btn-primary" href="#ebook" onclick="goTo('ebook');return false;">Get the Free E-book &rarr;</a>
+  </section>
+  <section class="ebook-banner ebook-banner--christmas" aria-label="A Christmas gift from PEAK: the free Food Fight e-book">
     <svg class="ebook-gift" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h26v17H7zM4 11h32v7H4zM20 11v24M20 11c-8 0-12-2-12-6 0-5 12-4 12 6Zm0 0c8 0 12-2 12-6 0-5-12-4-12 6Z"/></svg>
     <h2 class="ebook-banner-title">Merry Christmas!</h2>
     <p class="ebook-banner-greeting">With warm wishes from the team at PEAK Cognitive Longevity</p>
