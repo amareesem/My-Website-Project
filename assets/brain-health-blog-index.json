@@ -186,5 +186,26 @@
     "readingTime": 7,
     "author": "Lori King, MD",
     "excerpt": "A packed December is real, and it is not a diagnosis. Observational studies have associated ongoing midlife stress with later dementia risk, and higher perceived stress with faster cognitive decline in older adults. Stress is not one of the Lancet Commission's 14 factors. A few small pressure valves can still help you get through the month."
+  },
+  {
+    "title": "Someone Will Mention It at the Table: Family History and Your Brain",
+    "seoTitle": "Family History of Dementia: What Genes Do and Do Not Decide",
+    "description": "What family history and genes do and do not decide about dementia risk, including a large UK Biobank study and careful next steps before holiday gatherings.",
+    "slug": "family-history-dementia",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "family history",
+      "genetics",
+      "dementia risk",
+      "holidays"
+    ],
+    "focusKeyword": "family history of dementia",
+    "featuredImage": "/assets/blog/brain-health/family-history-dementia.jpg",
+    "featuredImageAlt": "A family dinner table set for a holiday meal, with an empty chair and a basket of rolls",
+    "publishedAt": "2026-12-03",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "Family history raises the chance of dementia. It does not write the ending. A large study associated a more favorable lifestyle pattern with lower dementia risk even among people at high genetic risk, and the National Institute on Aging says a family history does not mean you will definitely develop the disease."
   }
 ]
