@@ -207,5 +207,26 @@
     "readingTime": 7,
     "author": "Lori King, MD",
     "excerpt": "Family history raises the chance of dementia. It does not write the ending. A large study associated a more favorable lifestyle pattern with lower dementia risk even among people at high genetic risk, and the National Institute on Aging says a family history does not mean you will definitely develop the disease."
+  },
+  {
+    "title": "The Open Bar Is Doing Fine on Its Own: Alcohol and Your Brain",
+    "seoTitle": "Alcohol and Brain Health: What the Research Shows During Party Season",
+    "description": "What research shows about alcohol and brain health during party season, including imaging studies, their limits, and how UK units compare with U.S. drinks.",
+    "slug": "alcohol-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "alcohol",
+      "holidays",
+      "dementia risk",
+      "brain structure"
+    ],
+    "focusKeyword": "alcohol and brain health",
+    "featuredImage": "/assets/blog/brain-health/alcohol-brain-health.jpg",
+    "featuredImageAlt": "A kitchen table crowded with glasses around a punch bowl of citrus punch",
+    "publishedAt": "2026-12-08",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "Holiday parties make a third pour easy to accept. Observational imaging studies have associated regular drinking, including at levels many people call moderate, with differences in brain structure. That is not the same as proving that one toast causes harm, and it is a reason to be curious about the pattern over time."
   }
 ]
