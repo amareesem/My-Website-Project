@@ -228,5 +228,26 @@
     "readingTime": 7,
     "author": "Lori King, MD",
     "excerpt": "Holiday parties make a third pour easy to accept. Observational imaging studies have associated regular drinking, including at levels many people call moderate, with differences in brain structure. That is not the same as proving that one toast causes harm, and it is a reason to be curious about the pattern over time."
+  },
+  {
+    "title": "The Cuff Between the Greeting Cards: Blood Pressure and Your Brain",
+    "seoTitle": "Blood Pressure and Dementia Risk: What the SPRINT MIND Trial Found",
+    "description": "What the SPRINT MIND trial found about blood pressure and dementia risk, including the main result, the MCI finding, and why midlife numbers still matter.",
+    "slug": "blood-pressure-dementia-risk",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "blood pressure",
+      "hypertension",
+      "SPRINT MIND",
+      "dementia risk"
+    ],
+    "focusKeyword": "blood pressure and dementia risk",
+    "featuredImage": "/assets/blog/brain-health/blood-pressure-dementia-risk.jpg",
+    "featuredImageAlt": "A blood pressure cuff beside blank envelopes, wrapping paper, and a ribbon",
+    "publishedAt": "2026-12-10",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Midlife high blood pressure is one of the dementia risk factors that can be worked on, and it is easy to walk past in a busy season. The SPRINT MIND trial did not significantly reduce probable dementia, its primary outcome, but it did reduce mild cognitive impairment. Know your numbers, and talk with your clinician about a personal target."
   }
 ]
