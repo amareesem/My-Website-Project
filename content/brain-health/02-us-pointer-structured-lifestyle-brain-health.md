@@ -61,7 +61,7 @@ The self-guided group also improved, with far fewer meetings and less hands-on c
 
 Willpower is a shaky plan, especially when work, family, and holidays compete for your attention. It is like trying to hold a door open with your foot while carrying groceries. Structure is different. It might look like a standing walking date, a weekly menu, a class you already paid for, or a clinician who will ask how the week went.
 
-This is also how PEAK Cognitive Longevity is built. After a consultation and personal testing, the program does not ask you to change everything at once. It offers one short module a week for 26 weeks, grouped into six Basecamps, with monthly physician visits and a way to stay in touch in between. The aim is a plan you can keep, not a burst of motivation that fades in February.
+This is also how PEAK Cognitive Longevity is built. After a consultation and personal testing, the programs do not ask you to change everything at once. PEAK Executive offers about 52 weekly modules across six Basecamps, with monthly physician visits and secure messaging in between. PEAK Trailhead offers 26 weekly modules across six monthly Basecamps for a self-guided start. The aim is a plan you can keep, not a burst of motivation that fades in February.
 
 If you want a small, food-related example of slowing down and paying attention, rather than overhauling your whole diet, see [Mindful Eating for Weight Loss: How Slowing Down Helps You Eat Less and Enjoy More](https://www.peakcognitivelongevity.com/blog/mindful-eating-weight-loss/).
 

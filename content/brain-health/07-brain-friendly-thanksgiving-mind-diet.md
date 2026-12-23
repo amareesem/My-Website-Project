@@ -73,7 +73,7 @@ If dementia has touched your family, a meal like this can also be a quiet way of
 
 ## Your Next Move
 
-If you want a fuller, practical guide to eating for your waistline, your health, and your brain, start with the free e-book [Food Fight](https://www.peakcognitivelongevity.com/#ebook). To see how nutrition fits into the six-month PEAK program, visit [The Program](https://www.peakcognitivelongevity.com/#program).
+If you want a fuller, practical guide to eating for your waistline, your health, and your brain, start with the free e-book [Food Fight](https://www.peakcognitivelongevity.com/#ebook). To see how nutrition fits into the PEAK programs, visit [The Program](https://www.peakcognitivelongevity.com/#program).
 
 Stay sharp. Stay strong. Stay PEAK.
 
