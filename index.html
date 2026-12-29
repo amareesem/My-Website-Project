@@ -7,7 +7,7 @@
   .nh h3{ font-size:1.2rem; }
   .nh p{ margin:0 0 1em; }
   .nh-btn-gold,.nh-btn-outline,.nh-btn-outlineLight{ display:inline-block; border-radius:999px; font-weight:600; text-decoration:none; text-align:center; transition:transform .15s ease, background .15s ease; }
-  .nh-btn-gold{ background:var(--gold); color:#fff !important; padding:16px 32px; font-size:1.05rem; }
+  .nh-btn-gold{ background:var(--gold,#b8961e); color:#0e1013 !important; padding:16px 32px; font-size:1.05rem; }
   .nh-btn-gold:hover{ background:#a3841a; transform:translateY(-1px); }
   .nh-btn-outline{ border:2px solid var(--blue); color:var(--blue) !important; padding:14px 30px; }
   .nh-btn-outline:hover{ background:var(--tint); }
@@ -19,7 +19,7 @@
   .nh-hero{ background:linear-gradient(135deg,var(--blue-dark) 0%,var(--blue) 60%,#3a6cc0 100%); color:#fff; display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center; padding:88px max(24px,calc((100vw - 1200px)/2)); }
   .nh-heroText p{ color:#e6ecf8; }
   .nh-eyebrow{ color:var(--gold-bright) !important; font-weight:600; letter-spacing:.04em; text-transform:uppercase; font-size:.95rem; }
-  .nh-eyebrowBlue{ color:var(--gold); font-weight:600; letter-spacing:.04em; text-transform:uppercase; font-size:.9rem; }
+  .nh-eyebrowBlue{ color:#795d08; font-weight:600; letter-spacing:.04em; text-transform:uppercase; font-size:.9rem; }
   .nh .nh-lead{ font-size:1.25rem; color:#fff; }
   .nh-heroPhoto{ width:100%; aspect-ratio:4/5; border-radius:24px; }
   .nh-trust{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px 40px; padding:22px 24px; background:var(--tint); color:var(--blue); font-weight:600; font-size:.98rem; }
@@ -49,7 +49,7 @@
   .nh-trail li:last-child h3,.nh-trail li:last-child p{ color:#fff; }
   .nh-trail li:last-child .nh-stage{ color:var(--gold-bright); }
   .nh-trail p{ font-size:.92rem; color:var(--ink-soft); margin:0; }
-  .nh-stage{ display:block; font-weight:600; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:var(--gold); margin-bottom:6px; }
+  .nh-stage{ display:block; font-weight:600; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#795d08; margin-bottom:6px; }
   .nh-peakGrid{ max-width:1100px; margin:48px auto 0; display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
   .nh-peakCard{ text-align:center; padding:8px; }
   .nh-letter{ display:inline-flex; align-items:center; justify-content:center; width:64px; height:64px; border-radius:50%; background:var(--blue); color:var(--gold-bright); font-family:'Lora',Georgia,serif; font-size:1.8rem; font-weight:700; margin-bottom:12px; }
@@ -80,7 +80,7 @@
   .nh-about-storyInner{ max-width:900px; margin:0 auto; }
   #page-about .physician-photo{ display:block; width:180px; height:180px; max-width:100%; border-radius:50%; object-fit:cover; margin:0 auto 18px; }
   #page-about h1,#page-about h2,#page-about h3{ font-family:'Lora',Georgia,serif; }
-  #page-about .living-band{ background:#EBF0FA; }
+  #page-about .living-band{ background:var(--fixed-band); }
   #page-about .belief-card{ padding:24px; }
   #page-about .decision-maker-card{ text-align:left; border-left:3px solid var(--gold); }
   .investment-table-wrap{ overflow-x:auto; margin-top:32px; background:#fff; border-radius:12px; }
@@ -171,7 +171,7 @@
     --footer-bg:#12222F; --footer-text:#FAFCFE; --footer-muted:#9AA9B6; --footer-border:#25394A;
     --pill-bg:#EAF1FC;
     --belief-bg:#F0F2F3; --belief-text:#5A6670;
-    --focus:#2878E8;
+    --focus:#2878E8; --fixed-band:#EBF0FA; --surface-link:#1D5FC2; --story-label:#795d08;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -183,7 +183,7 @@
       --btn2-bg:#2E4867; --btn2-bg-hover:#3D5A80; --btn2-text:#EAF0F5;
       --pill-bg:#1C2D3D;
       --belief-bg:#20242A; --belief-text:#9BA0A6;
-      --focus:#5C9CF0;
+      --focus:#5C9CF0; --fixed-band:#16232E; --surface-link:#5C9CF0; --story-label:#e8c84a;
     }
   }
   :root[data-theme="dark"]{
@@ -195,7 +195,7 @@
     --btn2-bg:#2E4867; --btn2-bg-hover:#3D5A80; --btn2-text:#EAF0F5;
     --pill-bg:#1C2D3D;
     --belief-bg:#20242A; --belief-text:#9BA0A6;
-    --focus:#5C9CF0;
+    --focus:#5C9CF0; --fixed-band:#16232E; --surface-link:#5C9CF0; --story-label:#e8c84a;
   }
   *{ box-sizing:border-box; }
   html{ scroll-behavior:smooth; }
@@ -222,6 +222,10 @@
   header.site .brand{ display:flex; flex:0 0 auto; align-items:center; gap:14px; margin-right:0; background:none; border:none; cursor:pointer; padding:0; }
   .brand img{ width:54px; height:54px; object-fit:contain; }
   header.site .brand img{ width:auto; height:92px; flex:0 0 auto; }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]) header.site .brand img{ background:#fff; border-radius:8px; }
+  }
+  :root[data-theme="dark"] header.site .brand img{ background:#fff; border-radius:8px; }
   .brand span{ font-family:'Roboto',sans-serif; font-weight:800; font-size:21px; color:var(--ink); white-space:nowrap; letter-spacing:-.01em; }
   nav.primary{ display:flex; align-items:center; gap:20px; }
   nav.primary button{ background:none; border:none; cursor:pointer; font-size:14.5px; font-weight:500; color:var(--body-text); padding:6px 0; border-bottom:2px solid transparent; }
@@ -373,11 +377,11 @@
   .tagline{ font-family:'Roboto'; font-style:italic; font-size:14px; color:#C7CEDA; margin-top:2px; }
   .foot-cols{ display:flex; gap:52px; flex-wrap:wrap; }
   .foot-col{ display:flex; flex-direction:column; gap:11px; }
-  .foot-col .label{ font-family:'Roboto'; font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:#7A808A; }
+  .foot-col .label{ font-family:'Roboto'; font-weight:600; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--footer-muted); }
   .foot-col button{ background:none; border:none; cursor:pointer; text-align:left; font-family:'Rubik'; font-size:13.5px; color:#D3D7DC; padding:0; }
   .foot-col button:hover{ color:var(--footer-text); }
-  footer.site .bottom{ border-top:1px solid var(--footer-border); margin-top:40px; padding:20px 0; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12px; color:#7A808A; }
-  footer.site .disclaimer{ font-size:11.5px; color:#5E6470; line-height:1.6; padding:16px 0 0; max-width:900px; }
+  footer.site .bottom{ border-top:1px solid var(--footer-border); margin-top:40px; padding:20px 0; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12px; color:var(--footer-muted); }
+  footer.site .disclaimer{ font-size:11.5px; color:var(--footer-muted); line-height:1.6; padding:16px 0 0; max-width:900px; }
 
   .page{ display:none; }
   .page.active{ display:block; }
@@ -470,24 +474,24 @@
     header.site .mobile-nav button:hover{ color:var(--ink); }
   }
   /* Patient reviews: inner-page quote cards */
-  .patient-quote-card{ background:#fff; border-left:4px solid #b8961e; border-radius:12px; box-shadow:0 10px 30px -18px rgba(18,29,38,.3); padding:26px 30px; display:flex; flex-direction:column; gap:12px; text-align:left; }
+  .patient-quote-card{ background:var(--surface); border-left:4px solid #b8961e; border-radius:12px; box-shadow:0 10px 30px -18px rgba(18,29,38,.3); padding:26px 30px; display:flex; flex-direction:column; gap:12px; text-align:left; }
   .timeline.has-quote{ grid-template-columns:repeat(3,minmax(0,1fr)); }
   .timeline.has-quote .step:first-child{ grid-column:1/-1; }
   .timeline .patient-quote-card{ grid-column:1/-1; margin:8px 0; }
   .patient-quote-card blockquote{ margin:0; font-family:'Lora',Georgia,serif; font-style:italic; font-size:17px; line-height:1.7; color:var(--ink); }
   .patient-quote-who{ margin:0; font-size:14.5px; color:var(--ink); }
-  .patient-quote-who span{ color:var(--muted); font-size:13px; }
-  .patient-quote-link{ font-size:14px; font-weight:600; color:var(--brand-blue); text-decoration:none; }
+  .patient-quote-who span{ color:var(--body-text); font-size:13px; }
+  .patient-quote-link{ font-size:14px; font-weight:600; color:var(--surface-link); text-decoration:none; }
   .patient-quote-link:hover{ text-decoration:underline; }
   .physician-review{ display:flex; flex-direction:column; gap:16px; align-items:center; text-align:center; }
   .physician-review .gold-rule{ width:64px; height:3px; background:#b8961e; border-radius:2px; }
   .physician-review blockquote{ margin:0; font-family:'Lora',Georgia,serif; font-size:20px; line-height:1.65; color:var(--ink); }
   /* Patient Stories page */
-  .story-card{ background:#fff; border:1px solid var(--border); border-radius:14px; padding:34px 36px; margin-top:28px; box-shadow:0 10px 30px -22px rgba(18,29,38,.3); scroll-margin-top:120px; }
+  .story-card{ background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:34px 36px; margin-top:28px; box-shadow:0 10px 30px -22px rgba(18,29,38,.3); scroll-margin-top:120px; }
   .story-card h2{ font-family:'Lora',Georgia,serif; font-size:26px; font-weight:700; }
-  .story-card .story-who{ font-size:14px; color:var(--muted); margin:4px 0 0; }
+  .story-card .story-who{ font-size:14px; color:var(--body-text); margin:4px 0 0; }
   .story-card .story-pull{ font-family:'Lora',Georgia,serif; font-size:21px; line-height:1.6; color:var(--ink); border-left:3px solid #b8961e; padding-left:18px; margin:22px 0 2px; }
-  .story-card h3{ font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:#b8961e; margin-top:28px; }
+  .story-card h3{ font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:var(--story-label); margin-top:28px; }
   .story-card p.story-text{ font-size:18px; line-height:1.75; margin-top:16px; }
   .story-disclaimer{ font-size:13.5px; color:var(--muted); text-align:center; margin-top:34px; line-height:1.6; }
   @media (max-width:600px){ .story-card{ padding:26px 22px; } }
@@ -1214,7 +1218,7 @@
       <p style="font-size:16px;line-height:1.7;color:#fff;">PEAK is paid out of pocket because insurance does not cover prevention of this kind. We offer clear options so payment never obscures the decision you're making.</p>
     </div>
   </section>
-  <section class="pad-lg" style="background:#EBF0FA;">
+  <section class="pad-lg" style="background:var(--fixed-band);">
     <div class="wrap">
       <div class="center-head"><h2 style="font-size:34px;font-weight:700;">Your investment in your brain&rsquo;s future</h2></div>
       <p class="narrow" style="font-size:15.5px;line-height:1.75;text-align:center;">Both PEAK Expedition and PEAK Trailhead include your complete baseline testing, a Review of Findings with Dr. Lori, and a protocol designed for you. The difference is how much physician guidance you want along the way.</p>
