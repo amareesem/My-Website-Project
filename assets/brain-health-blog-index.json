@@ -167,6 +167,153 @@
     "excerpt": "Social isolation and loneliness are associated with higher risk of cognitive decline, Alzheimer's disease, depression, and heart disease. Connection is one of the dementia risk factors we can work on, and the holidays are a natural time to practice it, without guilt."
   },
   {
+    "title": "The List Has a List: Holiday Stress and Your Brain",
+    "seoTitle": "Holiday Stress and Brain Health: What the Research Actually Shows",
+    "description": "What research really shows about holiday stress and brain health, including two key studies, their limits, and small ways to ease a packed December.",
+    "slug": "holiday-stress-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "stress",
+      "holidays",
+      "dementia risk",
+      "cognitive decline"
+    ],
+    "focusKeyword": "holiday stress and brain health",
+    "featuredImage": "/assets/blog/brain-health/holiday-stress-brain-health.jpg",
+    "featuredImageAlt": "A kitchen table with wrapping paper, a closed notebook, scissors, and a cup of tea",
+    "publishedAt": "2026-12-01",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "A packed December is real, and it is not a diagnosis. Observational studies have associated ongoing midlife stress with later dementia risk, and higher perceived stress with faster cognitive decline in older adults. Stress is not one of the Lancet Commission's 14 factors. A few small pressure valves can still help you get through the month."
+  },
+  {
+    "title": "Someone Will Mention It at the Table: Family History and Your Brain",
+    "seoTitle": "Family History of Dementia: What Genes Do and Do Not Decide",
+    "description": "What family history and genes do and do not decide about dementia risk, including a large UK Biobank study and careful next steps before holiday gatherings.",
+    "slug": "family-history-dementia",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "family history",
+      "genetics",
+      "dementia risk",
+      "holidays"
+    ],
+    "focusKeyword": "family history of dementia",
+    "featuredImage": "/assets/blog/brain-health/family-history-dementia.jpg",
+    "featuredImageAlt": "A family dinner table set for a holiday meal, with an empty chair and a basket of rolls",
+    "publishedAt": "2026-12-03",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "Family history raises the chance of dementia. It does not write the ending. A large study associated a more favorable lifestyle pattern with lower dementia risk even among people at high genetic risk, and the National Institute on Aging says a family history does not mean you will definitely develop the disease."
+  },
+  {
+    "title": "The Open Bar Is Doing Fine on Its Own: Alcohol and Your Brain",
+    "seoTitle": "Alcohol and Brain Health: What the Research Shows During Party Season",
+    "description": "What research shows about alcohol and brain health during party season, including imaging studies, their limits, and how UK units compare with U.S. drinks.",
+    "slug": "alcohol-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "alcohol",
+      "holidays",
+      "dementia risk",
+      "brain structure"
+    ],
+    "focusKeyword": "alcohol and brain health",
+    "featuredImage": "/assets/blog/brain-health/alcohol-brain-health.jpg",
+    "featuredImageAlt": "A kitchen table crowded with glasses around a punch bowl of citrus punch",
+    "publishedAt": "2026-12-08",
+    "readingTime": 7,
+    "author": "Lori King, MD",
+    "excerpt": "Holiday parties make a third pour easy to accept. Observational imaging studies have associated regular drinking, including at levels many people call moderate, with differences in brain structure. That is not the same as proving that one toast causes harm, and it is a reason to be curious about the pattern over time."
+  },
+  {
+    "title": "The Cuff Between the Greeting Cards: Blood Pressure and Your Brain",
+    "seoTitle": "Blood Pressure and Dementia Risk: What the SPRINT MIND Trial Found",
+    "description": "What the SPRINT MIND trial found about blood pressure and dementia risk, including the main result, the MCI finding, and why midlife numbers still matter.",
+    "slug": "blood-pressure-dementia-risk",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "blood pressure",
+      "hypertension",
+      "SPRINT MIND",
+      "dementia risk"
+    ],
+    "focusKeyword": "blood pressure and dementia risk",
+    "featuredImage": "/assets/blog/brain-health/blood-pressure-dementia-risk.jpg",
+    "featuredImageAlt": "A blood pressure cuff beside blank envelopes, wrapping paper, and a ribbon",
+    "publishedAt": "2026-12-10",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Midlife high blood pressure is one of the dementia risk factors that can be worked on, and it is easy to walk past in a busy season. The SPRINT MIND trial did not significantly reduce probable dementia, its primary outcome, but it did reduce mild cognitive impairment. Know your numbers, and talk with your clinician about a personal target."
+  },
+  {
+    "title": "It Is Dark at 5:07 p.m.: Winter Light, Mood, and Your Brain",
+    "seoTitle": "Winter Light and Brain Health: Shorter Days, Mood, and Time Outdoors",
+    "description": "How shorter winter days relate to mood, sleep, and time outdoors, including a large UK Biobank study and when seasonal mood changes deserve a clinical conversation.",
+    "slug": "winter-light-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "winter light",
+      "mood",
+      "sleep",
+      "circadian rhythm"
+    ],
+    "focusKeyword": "winter light and brain health",
+    "featuredImage": "/assets/blog/brain-health/winter-light-brain-health.jpg",
+    "featuredImageAlt": "A person standing by a window in late afternoon winter light, with a darkening sky outside",
+    "publishedAt": "2026-12-15",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Short winter days can make 5 p.m. feel like bedtime. A large UK Biobank study associated more daytime time outdoors with better mood and sleep-related measures. That is not a dementia trial, and it is a reason to use the daylight you have, without turning winter into a project."
+  },
+  {
+    "title": "Your Results Are Normal. See You Next Year.",
+    "seoTitle": "Normal Lab Results and Brain Health: What a Checkup Can and Cannot Tell You",
+    "description": "What a standard checkup can and cannot tell you about brain health, including why 'normal' labs are not the whole story and what newer Alzheimer's blood tests can and cannot do.",
+    "slug": "normal-lab-results-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "lab results",
+      "biomarkers",
+      "checkup",
+      "dementia risk"
+    ],
+    "focusKeyword": "normal lab results brain health",
+    "featuredImage": "/assets/blog/brain-health/normal-lab-results-brain-health.jpg",
+    "featuredImageAlt": "A woman at a kitchen table looks at a laptop, with a winter window behind her",
+    "publishedAt": "2026-12-17",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "A standard checkup matters, and 'normal' is a reference range, not the whole story of your brain-health risk. Newer Alzheimer's blood tests are real and moving quickly, and they have clear limits. They cannot tell for sure whether a person will develop the disease."
+  },
+  {
+    "title": "A Life Worth Staying Sharp For: Purpose, Presence, and the Holidays",
+    "seoTitle": "Purpose in Life and Brain Health: Why Meaning Matters as the Year Ends",
+    "description": "How a sense of purpose relates to brain health, including a Rush Memory and Aging Project study, and why presence matters as the year ends.",
+    "slug": "purpose-in-life-brain-health",
+    "category": "Brain Health",
+    "tags": [
+      "Brain Health",
+      "purpose",
+      "holidays",
+      "Alzheimer's",
+      "well-being"
+    ],
+    "focusKeyword": "purpose in life and brain health",
+    "featuredImage": "/assets/blog/brain-health/purpose-in-life-brain-health.jpg",
+    "featuredImageAlt": "Wrapped gifts on a living room table beside a window, with winter light on an empty armchair",
+    "publishedAt": "2026-12-22",
+    "readingTime": 6,
+    "author": "Lori King, MD",
+    "excerpt": "Under the wrapping paper and the travel plans is a simpler wish: to be present for the people we love, and to keep a life that still feels like our own. In one long-term study, greater purpose in life was associated with a lower risk of later Alzheimer's disease. That finding is observational, not a promise, and it is still worth taking seriously."
+  },
+  {
     "title": "The January 2 Gym, and the Quiet Tuesday After: Resolutions That Stick",
     "seoTitle": "New Year Resolutions That Stick: Small Habits for Brain Health",
     "description": "Why small, repeated habits beat a January overhaul, including habit-formation research and a link to what the U.S. POINTER trial found about structure and support.",

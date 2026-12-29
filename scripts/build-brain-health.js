@@ -351,9 +351,9 @@ async function writeCrawlFiles(entries) {
   const blogLines = entries.map(entry => `- ${entry.publishedAt || 'undated'}. ${entry.title}. ${entry.loc}`);
   const llms = `# PEAK Cognitive Longevity
 
-> Physician-led six-month cognitive longevity program based in Southlake, Texas, with video visits nationwide.
+> Physician-led cognitive longevity programs based in Southlake, Texas, with video visits nationwide.
 
-PEAK Cognitive Longevity is led by Dr. Lori King, MD, and Dr. Chris King, MD. Patients meet with their own physician. The program uses advanced testing and a personal plan. It does not diagnose, treat, or cure dementia or Alzheimer's disease.
+PEAK Cognitive Longevity was founded by Dr. Lori King, MD, and Dr. Chris King, MD. Patients meet with Dr. Lori. Its programs use advanced testing and a personal plan. They do not diagnose, treat, or cure dementia or Alzheimer's disease.
 
 Of the known risk factors for dementia, more than 80% are modifiable, and the Lancet Commission estimates that addressing just 14 of them could prevent or delay up to 45% of dementia cases worldwide.
 
