@@ -102,6 +102,18 @@ configuration the endpoint returns an explicit error, never a success message.
 
 ## Privacy and scope
 
+### Email-list signup
+
+The Contact and Program pages embed the same provider-hosted inquiry form
+(`HHOTwxuO0dmsCvMv06dR`). Health Experts Alliance manages its fields, CAPTCHA,
+consent, submission confirmation, email segment, and follow-up automation.
+Both embeds use a 640px height to accommodate the provider's Cloudflare CAPTCHA
+and submit button, with internal scrolling available for taller content.
+Before publishing, confirm CAPTCHA is enabled, configure the success message
+("Thank you. You should be receiving an email to your inbox shortly."), and
+verify that a test subscriber enters the intended segment and receives the
+follow-up email. The website cannot verify these provider-side settings.
+
 This is a general-inquiry form, not a medical-record submission portal. Its text
 asks visitors not to include sensitive health information or emergency requests.
 Resend processes the contact details and message; review its terms, retention,

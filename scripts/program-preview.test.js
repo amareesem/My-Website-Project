@@ -39,3 +39,13 @@ test('introductory videos do not preload on the homepage', () => {
   assert.equal(videos.length, 2);
   for (const video of videos) assert.match(video, /preload="none"/);
 });
+
+test('email signup is available in the requested program and contact locations', () => {
+  const formUrl = 'https://link.peakcognitivelongevity.com/widget/form/HHOTwxuO0dmsCvMv06dR';
+  const program = html.split('<div class="page" id="page-program">')[1].split('<!-- EVIDENCE -->')[0];
+  const contact = html.split('<div class="page" id="page-contact">')[1].split('<div class="page ebook-page"')[0];
+  assert.match(program, /Want to know more about our program\? Join our email list\.[\s\S]*?title="Program email list signup"[\s\S]*?Book Your Consultation/);
+  assert.match(contact, /We typically respond within one business day\.[\s\S]*?Want to find out more\? Join our email list here\.[\s\S]*?title="Contact email list signup"/);
+  assert.ok(program.includes(`src="${formUrl}"`));
+  assert.ok(contact.includes(`src="${formUrl}"`));
+});
